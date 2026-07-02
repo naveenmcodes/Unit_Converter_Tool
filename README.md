@@ -22,6 +22,11 @@ Features:
   - Celsius to Fahrenheit
   - Fahrenheit to Celsius
 
+Screenshot:
+
+<img width="591" height="342" alt="image" src="https://github.com/user-attachments/assets/5733c40f-dca8-47d5-bf30-ca83eadb8f5c" />
+
+
 
 How to Run:
 
